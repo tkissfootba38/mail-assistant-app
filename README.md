@@ -32,3 +32,8 @@
 - 結果の表示デザイン改善
 - GitHub公開
 - 実演動画の作成
+
+
+## 🎥 デモ動画
+
+https://youtu.be/wgsMMed98F4
